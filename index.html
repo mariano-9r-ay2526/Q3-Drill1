@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</body>
+</html>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Q3 Drill #1 - Basic Calculator</title>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Basic Calculator</h1>
+        <p>Click the button to get the product of 9 and 3</p>
+        <p>The answer is...</p>
+
+        <!-- BUTTONS -->
+        <button type="button" class="btn btn-btn-success" onclick="window.location.reload()">Calculate..</button>
+        <button type="button" class="btn-btn-success" onclick="window.location.reload()">Refresh</button>
+        <button type="button"                   
+        class="btn-btn-warning"
+        onclick="
+             let var1 = 9;
+             let var2 = 3;
+             let product = var1*var2;
+             document.getElementById('Product').innerHTML='The answer is:' + product";> 
+
+
+    </div>
+
+</body>
+</html>
